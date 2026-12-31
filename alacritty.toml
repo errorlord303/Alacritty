@@ -1,0 +1,50 @@
+[colors.primary]
+background = "#30232e"
+foreground = "#e8c4d5"
+
+[colors.normal]
+black   = "#382638"
+red     = "#f07898"
+green   = "#b6d5b5"
+yellow  = "#efb59d"
+blue    = "#b4a0e8"
+magenta = "#e58fbe"
+cyan    = "#b7c5e8"
+white   = "#e8c4d5"
+
+[colors.bright]
+black   = "#80667e"
+red     = "#ff9eb8"
+green   = "#d0e8c7"
+yellow  = "#ffd1b8"
+blue    = "#d2baff"
+magenta = "#ffc0dd"
+cyan    = "#d6e0ff"
+white   = "#fff0f6"
+
+[colors.cursor]
+cursor = "#ff9ebb"
+text = "#211722"
+
+[colors.selection]
+background = "#70465f"
+text = "#fff0f6"
+
+[font]
+size = 14.0
+
+[window]
+opacity = 0.80
+blur = true
+padding = { x = 12, y = 12 }
+dynamic_padding = true
+decorations = "None"
+
+[cursor]
+style = { shape = "Block", blinking = "On" }
+blink_interval = 500
+unfocused_hollow = true
+
+[scrolling]
+history = 10000
+multiplier = 3
